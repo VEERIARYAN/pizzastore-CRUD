@@ -1,0 +1,31 @@
+{
+  "pizza_items": [
+    {
+      "image": "https://media.istockphoto.com/id/153444470/photo/pizza.jpg?b=1&s=612x612&w=0&k=20&c=thGXCculzhgVYulZZ8AXS38xGOJVgrYaReCC24Eq158=",
+      "pizza_name": "pizza2",
+      "cost": 299,
+      "size": 120,
+      "type": "Chicken_Pizza",
+      "description": "test2",
+      "id": "2"
+    },
+    {
+      "image": "https://media.istockphoto.com/id/1442417585/photo/person-getting-a-piece-of-cheesy-pepperoni-pizza.jpg?b=1&s=612x612&w=0&k=20&c=HU9fGxunk5fCW3pN-I1cS53X8--QBgYYDUPInhyTMZU=",
+      "pizza_name": "pizza3",
+      "cost": 599,
+      "size": 120,
+      "type": "Chicken_Pizza",
+      "description": "none",
+      "id": "3"
+    },
+    {
+      "image": "https://media.istockphoto.com/id/187248625/photo/pepperoni-pizza.jpg?b=1&s=612x612&w=0&k=20&c=PiYdpOdMmoJDChL_6FV2yvIff1OYJrETf4tizMsX6Sg=",
+      "pizza_name": "pizza4",
+      "cost": 399,
+      "size": 120,
+      "type": "Chicken_Pizza",
+      "description": "none",
+      "id": "4"
+    }
+  ]
+}
